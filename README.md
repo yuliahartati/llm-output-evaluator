@@ -78,7 +78,7 @@ Additional examples may be added in future versions.
 
 ---
 
-Human Judgment and Decision Authority
+## Human Judgment and Decision Authority
 
 This application provides AI-generated evaluations, scores, and recommendations to support human decision-making.
 
