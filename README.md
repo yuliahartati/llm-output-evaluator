@@ -78,6 +78,22 @@ Additional examples may be added in future versions.
 
 ---
 
+Human Judgment and Decision Authority
+
+This application provides AI-generated evaluations, scores, and recommendations to support human decision-making.
+
+AI-generated assessments should not be treated as absolute truth or unquestionable conclusions.
+
+For LLM Output Evaluation, evaluation scores and feedback are advisory assessments, not definitive judgments of quality or truth.
+
+The final decision remains with the human user.
+
+Users are responsible for reviewing, validating, and deciding whether to accept, modify, or reject AI-generated recommendations and outputs.
+
+AI assists human judgment; it does not replace it.
+___
+
+
 ## License
 
 MIT License
